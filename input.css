@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+.light{
+    --textcol: rgb(0, 0, 0); 
+    --background: rgb(255, 255, 255);
+    --box: rgb(229, 231, 235);
+}
+.dark {
+    --textcol: rgb(255, 255, 255);
+    --background: rgb(0, 0, 0); 
+    --box:rgb(50, 50, 50);
+}
+
+@theme{
+    --color-bg:  var(--background);
+    --color-textcol: var(--textcol);
+    --color-box: var(--box);
+
+}
